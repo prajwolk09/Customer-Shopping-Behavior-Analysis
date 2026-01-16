@@ -86,7 +86,6 @@ Key business questions answered using PostgreSQL:
 ## 👤 Author
 
 **Prajowal Karki**
-Data Analytics Enthusiast
 
 ---
 
