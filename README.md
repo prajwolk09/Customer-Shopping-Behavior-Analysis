@@ -6,6 +6,11 @@ This project analyzes customer shopping behavior using transactional data from 3
 
 The project demonstrates an end-to-end data analytics workflow using **Python**, **PostgreSQL**, and **Power BI**, covering data cleaning, exploratory analysis, SQL-based business queries, and interactive dashboard visualization.
 
+<p align="center">
+  <img src="Screenshot 2026-01-16 111723.png"/>
+</p>
+
+
 ---
 
 ## 📊 Dataset Description
